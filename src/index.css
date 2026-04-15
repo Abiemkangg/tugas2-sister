@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap');
+
+:root {
+  --bg: #e7f3f8;
+  --text: #194658;
+  --text-soft: #497183;
+  --text-strong: #0d2f3d;
+  --panel-bg: rgba(255, 255, 255, 0.82);
+  --panel-border: #bfdbe8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 14% 18%, rgba(125, 211, 252, 0.42), transparent 38%),
+    radial-gradient(circle at 85% 78%, rgba(251, 146, 60, 0.32), transparent 36%),
+    linear-gradient(180deg, #e9f6fb 0%, #deedf4 100%);
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3,
+strong,
+button {
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
+}
